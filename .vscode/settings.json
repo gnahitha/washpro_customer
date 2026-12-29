@@ -1,0 +1,6 @@
+{
+  "dart.flutterHotReloadOnSave": "never",
+  "dart.flutterHotRestartOnSave": true,
+  "editor.formatOnSave": true,
+  "files.autoSave": "onFocusChange"
+}

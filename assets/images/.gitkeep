@@ -1,0 +1,8 @@
+# Assets folder
+
+Place your image assets here. The following images are referenced in pubspec.yaml:
+
+- logo.png
+- addvehicle.png
+
+Add Wash Pro brand images or other custom assets needed by the app.
